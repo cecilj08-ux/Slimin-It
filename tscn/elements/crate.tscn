@@ -124,44 +124,53 @@ polygon = PackedVector2Array(-3.5, -4, 3.5, -4, 4, -3.5, 4, 3.5, 3.5, 4, -3.5, 4
 occluder = SubResource("OccluderPolygon2D_d68qw")
 
 [node name="leftRay" type="RayCast2D" parent="." unique_id=1243195588]
+visible = false
 position = Vector2(0, 3.5)
 target_position = Vector2(-4, 0)
 collision_mask = 32
 
 [node name="leftRay2" type="RayCast2D" parent="." unique_id=661704761]
+visible = false
 target_position = Vector2(-4, 0)
 collision_mask = 32
 
 [node name="leftRay3" type="RayCast2D" parent="." unique_id=1975167340]
+visible = false
 position = Vector2(0, -3.5)
 target_position = Vector2(-4, 0)
 collision_mask = 32
 
 [node name="upRay" type="RayCast2D" parent="." unique_id=1529821333]
+visible = false
 position = Vector2(-3.5, -3.5)
 target_position = Vector2(0, -4)
 collision_mask = 32
 
 [node name="upRay2" type="RayCast2D" parent="." unique_id=1677972215]
+visible = false
 position = Vector2(0, -3.5)
 target_position = Vector2(0, -4)
 collision_mask = 32
 
 [node name="upRay3" type="RayCast2D" parent="." unique_id=1377754166]
+visible = false
 position = Vector2(3.5, -3.5)
 target_position = Vector2(0, -4)
 collision_mask = 32
 
 [node name="rightRay" type="RayCast2D" parent="." unique_id=1114542725]
+visible = false
 position = Vector2(0, 3.5)
 target_position = Vector2(4, 0)
 collision_mask = 32
 
 [node name="rightRay2" type="RayCast2D" parent="." unique_id=1277228891]
+visible = false
 target_position = Vector2(4, 0)
 collision_mask = 32
 
 [node name="rightRay3" type="RayCast2D" parent="." unique_id=477405258]
+visible = false
 position = Vector2(0, -3.5)
 target_position = Vector2(4, 0)
 collision_mask = 32
@@ -169,6 +178,7 @@ collision_mask = 32
 [node name="topCollision" type="StaticBody2D" parent="." unique_id=10407517]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="topCollision" unique_id=601068619]
+visible = false
 shape = SubResource("SegmentShape2D_d68qw")
 one_way_collision = true
 
@@ -176,6 +186,7 @@ one_way_collision = true
 rotation = 3.1415927
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="bottomCollision" unique_id=1943846907]
+visible = false
 shape = SubResource("SegmentShape2D_d68qw")
 one_way_collision = true
 

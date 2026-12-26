@@ -64,7 +64,7 @@ func _physics_process(delta: float) -> void:
 	apply_gravity(delta)
 # Animation
 	ani.speed_scale = 1+abs(velocity.x)*0.075
-	if is_on_floor(): ani.play("walk" if target else "idle")
+	if is_on_floor(): ani.play("walk" if target and speed != 0 else "idle")
 	elif not is_on_floor():
 		ani.stop()
 		sprite.texture = jump_sprite

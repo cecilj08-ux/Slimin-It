@@ -130,9 +130,6 @@ _data = {
 &"walk": SubResource("Animation_08a46")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ip2ov"]
-size = Vector2(8, 7)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u4c7w"]
 size = Vector2(8, 7)
 
@@ -197,10 +194,6 @@ vframes = 2
 [node name="AnimationPlayer" type="AnimationPlayer" parent="playerSprite" unique_id=957333527]
 libraries/ = SubResource("AnimationLibrary_08a46")
 
-[node name="playerCollision" type="CollisionShape2D" parent="." unique_id=913928945]
-position = Vector2(0, 0.5)
-shape = SubResource("RectangleShape2D_ip2ov")
-
 [node name="playerHitbox" type="Area2D" parent="." unique_id=669966532]
 collision_layer = 0
 collision_mask = 208
@@ -259,6 +252,9 @@ emitting = false
 fixed_fps = 0
 draw_order = 0
 process_material = SubResource("ParticleProcessMaterial_vtaxf")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=568344411]
+polygon = PackedVector2Array(-3.5, -3, 3.5, -3, 4, -2.5, 4, 3.5, 3.5, 4, -3.5, 4, -4, 3.5, -4, -2.5)
 
 [connection signal="body_entered" from="playerHitbox" to="." method="_on_player_hitbox_body_entered"]
 [connection signal="body_exited" from="playerHitbox" to="." method="_on_player_hitbox_body_exited"]
